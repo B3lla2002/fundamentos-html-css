@@ -1,0 +1,35 @@
+/* selector por etiqueta */
+body { 
+    background-color: lightsteelblue;
+}
+
+h1 { 
+    color: rgb(79, 79, 238);
+}
+
+div p {
+    color:red;
+ }
+
+article p { 
+    color: peru;
+}
+
+h2 { 
+    color: rgb(17, 231, 17);
+}
+
+/* selector por clase */
+.texto-article {
+    font-size: 30px;
+    color: brown;
+}
+
+.texto-plano { 
+    color: tomato;
+}
+
+/* selector por id */
+#subtitulo {
+    color: rebeccapurple;
+}
